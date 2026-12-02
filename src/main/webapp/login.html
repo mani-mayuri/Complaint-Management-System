@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+	<head>
+	    <title>User Login</title>
+	
+	    <style>
+	        body {
+	            margin: 0;
+	            height: 100vh;
+	            display: flex;
+	            justify-content: center;
+	            align-items: center;
+	            font-family: Arial;
+	            background-color: #f2f2f2;
+	        }
+	
+	        .container {
+	            background-color: white;
+	            padding: 30px;
+	            border-radius: 10px;
+	            box-shadow: 0 0 10px gray;
+	            width: 300px;
+	        }
+	
+	        input {
+	            width: 100%;
+	            padding: 8px;
+	            margin-top: 5px;
+	            box-sizing: border-box;
+	        }
+	
+	        button {
+	            width: 100%;
+	            padding: 10px;
+	            background-color: #007bff;
+	            color: white;
+	            border: none;
+	            border-radius: 5px;
+	            cursor: pointer;
+	        }
+	    </style>
+	
+	</head>
+	<body>
+	
+	    <div class="container">
+	
+	        <h2>Login to Your Account</h2>
+	
+	        <form action= "userAccount" method="post">
+	
+	            <label>Email:</label>
+	            <input type="email" name="email"
+	                   placeholder="Enter your email" required>
+	
+	            <br><br>
+	
+	            <label>Password:</label>
+	            <input type="password" name="password"
+	                   placeholder="Enter your password" required>
+	
+	            <br><br>
+	
+	            <input type="hidden" name="action" value="login">
+	
+	            <button type="submit">Login</button>
+	
+	        </form>
+	
+	    </div>
+	
+	</body>
+</html>
